@@ -11,7 +11,7 @@ A game that can be run in the command line based on knowing the probability of d
 
 ## Requirements
 
--Python 3.8+
+-Python 3.9+
 
 ## Installation
 ```bash
